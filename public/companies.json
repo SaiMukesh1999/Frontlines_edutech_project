@@ -1,0 +1,8 @@
+[
+{ "id": 1, "name": "Acme Corp", "industry": "Manufacturing", "location": "Bengaluru", "employees": 250 },
+{ "id": 2, "name": "BlueWave Tech", "industry": "Software", "location": "Hyderabad", "employees": 120 },
+{ "id": 3, "name": "GreenFoods", "industry": "Food", "location": "Mumbai", "employees": 80 },
+{ "id": 4, "name": "FinTrust", "industry": "Finance", "location": "Chennai", "employees": 400 },
+{ "id": 5, "name": "HealthPlus", "industry": "Healthcare", "location": "Delhi", "employees": 200 },
+{ "id": 6, "name": "CloudNine", "industry": "Software", "location": "Bengaluru", "employees": 60 }
+]
